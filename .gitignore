@@ -1,0 +1,9 @@
+# Local secrets — never commit API keys
+prototype/js/config.local.js
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
